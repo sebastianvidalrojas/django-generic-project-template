@@ -48,11 +48,14 @@ button {
     -webkit-appearance: button;
 }
 
-.inline-button {
-    display: inline-block;
-    text-decoration: none;
+.anchor-button {
+    appearance: none;
     border: none;
+    display: inline-block;
+    color: currentColor;
     cursor: pointer;
+    font: inherit;
+    text-decoration: none;
 }
 
 .page__wrapper {
