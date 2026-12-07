@@ -26,19 +26,19 @@
                     {% csrf_token %}
                     <button type="submit" class="sign-in-button is-signed-in navbar-list__item">
                         Sign out
-                        <img class="icon" src="{% static 'vectors/sign_in_black.svg' %}" />
+                        {% include 'partials/svg/sign_in.svg' %}
                     </button>
                 </form>
                 {% else %}
                     <a class="sign-in-button is-guest navbar-list__item">
                         Sign in
-                        <img class="icon" src="{% static 'vectors/sign_in_black.svg' %}" />
+                        {% include 'partials/svg/sign_in.svg' %}
                     </a>
                 {% endif %}
             </nav>
 
             <button class="navbar-mobile__button" id="navbar-menu-button">
-                <img class="icon" src="{% static 'vectors/compact_menu_black.svg' %}" />
+                {% include 'partials/svg/navigation_menu_hamburger.svg' %}
             </button>
         </div>
     </div>
@@ -49,8 +49,8 @@
         <div class="navside-topbar__container navbar__container">
             <img class="navside__image"/>
             
-            <button class="navbar__button" id="navside-close-button">
-                <img class="icon" src="{% static 'vectors/close_white.svg' %}" />
+            <button class="navside__button" id="navside-close-button">
+                {% include 'partials/svg/navigation_close.svg' %}
             </button>
         </div>
 
@@ -66,13 +66,13 @@
                     {% csrf_token %}
                     <button type="submit" class="sign-in-button is-signed-in footer__anchor">
                         Sign out
-                        <img class="icon" src="{% static 'vectors/sign_in_white.svg' %}" />
+                        {% include 'partials/svg/sign_in.svg' %}
                     </button>
                 </form>
                 {% else %}
                     <a class="sign-in-button is-guest footer__anchor">
                         Sign in
-                        <img class="icon" src="{% static 'vectors/sign_in_white.svg' %}" />
+                        {% include 'partials/svg/sign_in.svg' %}
                     </a>
                 {% endif %}
             </nav>

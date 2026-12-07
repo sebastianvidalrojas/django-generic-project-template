@@ -64,6 +64,10 @@
     background: transparent;
 }
 
+.navside__button {
+    color: var(--color-primary-foreground);
+}
+
 .navside-list {
     display: flex;
     flex: 1;
