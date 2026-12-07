@@ -17,14 +17,15 @@ Including another URLconf
 
 from django.contrib import admin
 from django.shortcuts import render
-from django.urls import path
+from django.urls import include, path
 
 
 def index_debug(request):
-    return render(request, "base.html")
+    return render(request, "_base.html")
 
 
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("", index_debug),
+    path("", include("registration.urls")),
 ]

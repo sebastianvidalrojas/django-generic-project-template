@@ -16,6 +16,9 @@
     --color-background-foreground-light: color-mix(in srgb, var(--color-primary), white 20%);
     --color-background-foreground-lighter: color-mix(in srgb, var(--color-primary), white 40%);
     --color-background-foreground-lightest: color-mix(in srgb, var(--color-primary), white 60%);
+
+    --color-alert: red;
+    --color-alert-background: color-mix(in srgb, var(--color-alert), white 80%)
 }
 
 *, *::before, *::after {
@@ -25,6 +28,7 @@
 }
 
 a {
+    color: currentColor;
     cursor: pointer;
 }
 
@@ -44,20 +48,11 @@ button {
     -webkit-appearance: button;
 }
 
-.border-background-darker {
-    border: 1px solid var(--color-background-darker);
-}
-
-.border-bottom-background-darker {
-    border-bottom: 1px solid var(--color-background-darker);
-}
-
-.border-top-background-darker {
-    border-top: 1px solid var(--color-background-darker);
-}
-
-.content-padding-generic {
-    padding: 2rem;
+.inline-button {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
 }
 
 .page__wrapper {

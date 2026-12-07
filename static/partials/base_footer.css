@@ -1,3 +1,7 @@
+.footer__wrapper {
+    border-top: 1px solid var(--color-background-darker);
+}
+
 .footer__container {
     padding: 1.66rem;
     margin-inline: auto;
@@ -34,10 +38,6 @@
 
 .footer__policy {
     width: 16rem;
-}
-
-.footer-compact__anchor {
-    text-decoration: underline;
 }
 
 @media (max-width: 56rem) {

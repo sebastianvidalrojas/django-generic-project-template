@@ -81,13 +81,6 @@
     font-weight: bold;
 }
 
-.sign-in-button {
-    display: inline-block;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-}
-
 @media (max-width: 56rem) {
     .navbar-list {
         display: none;
