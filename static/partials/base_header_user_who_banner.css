@@ -5,3 +5,8 @@
     padding: 0.33rem;
     text-align: center;
 }
+
+.user-who-banner__sign-out-button {
+    font-weight: bold;
+    text-decoration: underline;
+}
