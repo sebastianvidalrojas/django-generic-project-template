@@ -1,19 +1,19 @@
 {% load static %}
 
 <style>
-    @import url("{% static 'partials/base_header_navbar_navside.css' %}");
+    @import url('{% static "partials/base_header_navbar_navside.css" %}');
 </style>
 
 <nav class="navbar" role="navigation">
     <div class="navbar__container">
-        <img class="navbar-compact__image"/>
-    
+        <img class="navbar-compact__image">
+
         <nav class="navbar-list">
-            <img class="navbar__image"/>
-            
+            <img class="navbar__image">
+
             <a class="navbar-list__item">Anchor</a>
         </nav>
-        
+
         <div class="navbar-toolbar__container">
             <nav class="navbar-list">
                 <a class="navbar-list__item">Anchor</a>
@@ -34,8 +34,8 @@
 <aside class="navside" id="navbar-menu" role="navigation">
     <div class="navside__container">
         <div class="navside-topbar__container navbar__container">
-            <img class="navside__image"/>
-            
+            <img class="navside__image">
+
             <button class="navside__button" id="navside-close-button">
                 {% include 'svg/navigation_close.svg' %}
             </button>
@@ -45,7 +45,7 @@
             <a class="navside-list__item">Anchor</a>
             <a class="navside-list__item">Anchor</a>
         </nav>
-        
+
         <footer>
             <nav class="navside-list">
                 {% include 'partials/_sign_in_button.html' with style="footer__anchor" %}

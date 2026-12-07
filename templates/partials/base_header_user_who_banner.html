@@ -1,13 +1,14 @@
 {% load static %}
 
 {% if user.is_authenticated %}
-<style>
-    @import url("{% static 'partials/base_header_user_who_banner.css' %}");
-</style>
+    <style>
+        @import url('{% static "partials/base_header_user_who_banner.css" %}');
+    </style>
 
-<div class="user-who-banner__container">
-    <p>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-    </p>
-</div>
+    <div class="user-who-banner__container">
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua.
+        </p>
+    </div>
 {% endif %}

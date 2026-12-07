@@ -21,7 +21,7 @@ from django.urls import include, path
 
 
 def index_debug(request):
-    return render(request, "_base.html")
+    return render(request, "base.html")
 
 
 urlpatterns = [

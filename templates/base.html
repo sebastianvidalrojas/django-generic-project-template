@@ -15,16 +15,15 @@
             <header role="banner">
                 {% include 'partials/base_header_user_who_banner.html' %}
                 {% include 'partials/base_header_navbar_navside.html' %}
-                
+
                 {% block header %}
                 {% endblock %}
             </header>
-            
+
             <main class="content" role="main">
-                {% block content %}
-                {% endblock %}
+                {% block content %} {% endblock %}
             </main>
-            
+
             <footer>
                 {% include 'partials/base_footer.html' %}
             </footer>
