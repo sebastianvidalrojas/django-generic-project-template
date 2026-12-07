@@ -13,7 +13,7 @@
     display: none;
 }
 
-.navbar-item {
+.navbar-list__item {
     margin-inline: 1rem;
     white-space: nowrap;
 }
@@ -22,6 +22,11 @@
 .navbar-toolbar__container {
     align-items: center;
     display: flex;
+}
+
+.navbar-sign-in {
+    display: inline;
+    margin: 0;
 }
 
 .navbar-toolbar__container {
@@ -67,9 +72,16 @@
     padding: 2rem;
 }
 
-.navside-item {
+.navside-list__item {
     font-size: 1.66rem;
     font-weight: bold;
+}
+
+.sign-in-button {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
 }
 
 @media (max-width: 56rem) {
