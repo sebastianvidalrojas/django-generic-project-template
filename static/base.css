@@ -82,6 +82,19 @@ input:focus {
     flex-direction: column;
 }
 
+.content-with-sidebar__container {
+    display: grid;
+    flex: 1;
+    grid-template-columns: var(--max-mobile-width) 16rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.content-sidebar {
+    border-left: 1px solid var(--color-background-darker);
+    border-top: none;
+}
+
 .form-field__container {
     margin-top: 1rem;
 }
@@ -127,5 +140,16 @@ input:focus {
     
     .content {
         width: 100%;
+    }
+
+    .content-with-sidebar__container {
+        grid-template-columns: 1fr;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .content-sidebar {
+        border-left: none;
+        border-top: 1px solid var(--color-background-darker);
     }
 }
