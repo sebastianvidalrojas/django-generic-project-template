@@ -7,7 +7,8 @@ class SignInForm(AuthenticationForm):
         label="Username",
         widget=forms.TextInput(
             attrs={
-                "class": "sign-in__field",
+                "class": "form__field sign-in__field",
+                "placeholder": "Enter your username",
                 "autocomplete": "username",
             }
         ),
@@ -16,10 +17,16 @@ class SignInForm(AuthenticationForm):
         label="Password",
         widget=forms.PasswordInput(
             attrs={
-                "class": "sign-in__field",
+                "class": "form__field sign-in__field",
+                "placeholder": "Enter your password",
                 "autocomplete": "password",
             }
         ),
+    )
+    remember_me = forms.BooleanField(
+        required=False,
+        initial=False,
+        label="Keep me logged in",
     )
     error_messages = {
         "invalid_login": ("Please enter a correct username and password."),

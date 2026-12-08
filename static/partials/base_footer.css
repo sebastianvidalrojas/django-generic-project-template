@@ -21,8 +21,9 @@
     padding-inline: 1rem;
 }
 
-.footer-section__title {
+.footer-section__heading {
     font-size: 1.33rem;
+    font-weight: normal;
 }
 
 .footer-compact__container {
@@ -40,7 +41,7 @@
     width: 16rem;
 }
 
-@media (max-width: 56rem) {
+@media (max-width: var(--max-mobile-width)) {
     .footer__container {
         align-items: flex-start;
         flex-direction: column;
