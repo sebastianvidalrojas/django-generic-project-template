@@ -132,7 +132,7 @@ input:focus {
     font-weight: bold;
 }
 
-@media (max-width: var(--max-mobile-width)) {
+@media (max-width: 56rem) {
     body {
         overflow-x: hidden;
     }
